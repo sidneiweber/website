@@ -69,6 +69,17 @@ Sempre tentando trabalhar ou estudar algo novo e isso pode por ventura virar um 
             <td><a target="_blank" href="https://cursolinux.sidneiweber.com.br">site</a></br><a target="_blank" href="https://github.com/sidneiweber/curso-linux">github</a></td>
         </tr>
         <tr>
+            <td><img class="customEntitityAlbum" style="background-color:transparent" src="cursoansible.svg"/></td>
+            <td>
+              Curso Ansible
+              {{< badge >}}
+              Active
+              {{< /badge >}}
+            </td>
+            <td>Curso de Ansible em trilhas: fundamentos, playbooks e automação avançada.</td>
+            <td><a target="_blank" href="https://cursoansible.sidneiweber.com.br">site</a></br><a target="_blank" href="https://github.com/sidneiweber/curso-ansible">github</a></td>
+        </tr>
+        <tr>
             <td><img class="customEntitityAlbum" style="background-color:transparent" src="caderninho.svg"/></td>
             <td>
               Caderninho de Jogos
